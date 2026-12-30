@@ -11,3 +11,9 @@ Inhalte nach Seite_Bio.pdf, neu formuliert und didaktisch ergänzt. Die Fotos si
 ## Repetition
 
 Vier unabhängig wählbare Tests mit je sechs Aufgaben in Grundwissen, Anwendung und Datenanalyse sowie vier offenen Transferfällen. Zahlenwerte werden mit Komma oder Punkt akzeptiert. Je Transferfall vergeben Lernende anhand der Musterlösung bis zu drei Punkte selbst. Diese Selbsteinschätzung ist keine automatische Benotung. Fehlende Punkte führen zu einer gezielten Übungsrunde. Bestwerte vollständiger Tests werden separat im Browser gespeichert. Freitexte werden weder gespeichert noch übertragen. Wechsel der Ansicht beendet die laufende Runde.
+
+## Prüfungssimulation
+
+35 Minuten für sechs Fälle mit je vier Teilaufgaben. Die Prüfung umfasst Diffusion, quantitative Transportmodelle, Membranproteine, Osmose, Pflanzenzellen und aktiven Transport. Auswahlfragen und Zahlenwerte ergeben je einen Punkt. Keine Teilpunkte, kein Abzug. Dezimalpunkt und Komma sind möglich. Die Auswertung unterscheidet offene und falsche Antworten und ordnet die Themen nach Punktzahl. Jede Lücke führt zu einer eigenen Folgeaufgabe. Übungserfolge verändern die Prüfungswertung nicht.
+
+Der Endzeitpunkt, die Antworten und der Übungsstand der letzten Prüfung bleiben bei verfügbarem lokalem Speicher in diesem Browser. Beim erneuten Öffnen nach Fristende wird der gespeicherte Stand ausgewertet. Nur einen Tab verwenden. Eine neue Prüfung ersetzt den vorherigen Versuch, beim Zurücksetzen über die XP-Anzeige werden auch Prüfungsdaten gelöscht. Die Fälle bleiben gleich, die Antwortoptionen werden gemischt. Die Simulation ist für das Selbststudium gedacht. Zeitmessung und Lösungen laufen im Browser und sind einsehbar.

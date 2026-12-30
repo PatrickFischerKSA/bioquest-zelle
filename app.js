@@ -13,7 +13,8 @@ try{let a=JSON.parse(localStorage.getItem(key));if(a?.length===8&&counts.every((
 const total=()=>done.reduce((a,b)=>a+b,0),next=()=>counts.findIndex((n,i)=>i<7&&done[i]<n),meter=(a,b)=>'<div class=meter><i style="width:'+a/b*100+'%"></i></div>'
 function head(tab){
  clearInterval(timer)
- $('nav').innerHTML=['Lernpfad','Labor','Lernkarten','Tests'].map((x,i)=>'<button class="'+(tab===i?'on':'')+'" onclick="'+['home()','lab()','cards()','testMenu()'][i]+'">'+(i===3?'':icon(i+1))+x+'</button>').join('')
+ document.body.classList.remove("examMode")
+ $('nav').innerHTML=['Lernpfad','Labor','Lernkarten','Tests','Prüfung'].map((x,i)=>'<button class="'+(tab===i?'on':'')+'" onclick="'+['home()','lab()','cards()','testMenu()','examMenu()'][i]+'">'+(i>=3?'':icon(i+1))+x+'</button>').join('')
  $('#xp').innerHTML=icon(4)+total()*10+' XP'
  window.scrollTo(0,0)
 }
@@ -36,7 +37,7 @@ function home(){
  let n=next(),sum=total()-done[7]
  main.innerHTML=`<div class=hero><div class=tag>Zellbiologie</div><h1>Mission Zelle</h1><p>Wie kommt Zucker ins Blut? Warum welkt Salat? Entdecke in 7 Etappen, wie Stoffe durch Zellen wandern.</p><button class=btn onclick="${n<0?'score()':'start('+n+')'}">${n<0?'Erfolge ansehen':sum?'Weiterlernen':'Mission starten'} ${arrow}</button></div>
  <div class="row section"><h2>Dein Lernpfad</h2><div class="row small">${meter(sum,29)} ${sum} von 29 Schritten</div></div>
- <div class=grid>${units.map(([name,q,c,qs],i)=>`<button class="card ${n===i?'current':''}" onclick="start(${i})">${art(i,c)}<span class=info><strong>${name}</strong><span class=small>${q}</span><span class=row>${done[i]===qs.length?'✓ Wiederholen':done[i]?'Weiterlernen':i===n?'Jetzt starten':'Starten'} · ${done[i]}/${qs.length} ${arrow}</span></span></button>`).join('')}</div><button class="btn repeat" onclick="testMenu()">Repetitionstests · 4 Niveaus ${arrow}</button><footer class=small>${save?'Dein Fortschritt bleibt in diesem Browser gespeichert.':'Speicherung gesperrt – Fortschritt gilt nur bis zum Neuladen.'}</footer>`
+ <div class=grid>${units.map(([name,q,c,qs],i)=>`<button class="card ${n===i?'current':''}" onclick="start(${i})">${art(i,c)}<span class=info><strong>${name}</strong><span class=small>${q}</span><span class=row>${done[i]===qs.length?'✓ Wiederholen':done[i]?'Weiterlernen':i===n?'Jetzt starten':'Starten'} · ${done[i]}/${qs.length} ${arrow}</span></span></button>`).join('')}</div><div class="examLinks"><button class="btn alt" onclick="testMenu()">Repetitionstests</button><button class=btn onclick="examMenu()">Prüfungssimulation ${arrow}</button></div><footer class=small>${save?'Dein Fortschritt bleibt in diesem Browser gespeichert.':'Speicherung gesperrt – Fortschritt gilt nur bis zum Neuladen.'}</footer>`
 }
 const panel=s=>main.innerHTML='<div class=panel><button class=back onclick="home()">← Lernpfad</button>'+s+'</div>'
 function start(i){unit=i;step=done[i]%counts[i];task()}
@@ -68,7 +69,7 @@ function finish(){
 }
 function score(){
  head(-1);panel('<h2>'+total()*10+' von 320 XP</h2>'+meter(total(),32)+'<p>Jeder neue gelöste Schritt bringt 10 XP. Du kannst beliebig oft üben.</p>'+units.map(([name],i)=>'<button class=answer onclick="start('+i+')">'+(counts[i]===done[i]?'✓ ':'')+name+' · '+done[i]+'/'+counts[i]+'</button>').join('')+'<button class=back id=reset>Fortschritt löschen</button>')
- $('#reset').onclick=()=>{if(confirm('Wirklich alle Schritte, Testergebnisse und XP in diesem Browser löschen?')){clearTests();done.fill(0);try{localStorage.removeItem(key)}catch{}home()}}
+ $('#reset').onclick=()=>{if(confirm('Wirklich alle Schritte, Prüfungen, Testergebnisse und XP in diesem Browser löschen?')){clearTests();clearExam();done.fill(0);try{localStorage.removeItem(key)}catch{}home()}}
 }
 function lab(mode=0){
  head(1)
