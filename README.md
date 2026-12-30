@@ -16,4 +16,13 @@ Vier unabhängig wählbare Tests mit je sechs Aufgaben in Grundwissen, Anwendung
 
 35 Minuten für sechs Fälle mit je vier Teilaufgaben. Die Prüfung umfasst Diffusion, quantitative Transportmodelle, Membranproteine, Osmose, Pflanzenzellen und aktiven Transport. Auswahlfragen und Zahlenwerte ergeben je einen Punkt. Keine Teilpunkte, kein Abzug. Dezimalpunkt und Komma sind möglich. Die Auswertung unterscheidet offene und falsche Antworten und ordnet die Themen nach Punktzahl. Jede Lücke führt zu einer eigenen Folgeaufgabe. Übungserfolge verändern die Prüfungswertung nicht.
 
-Der Endzeitpunkt, die Antworten und der Übungsstand der letzten Prüfung bleiben bei verfügbarem lokalem Speicher in diesem Browser. Beim erneuten Öffnen nach Fristende wird der gespeicherte Stand ausgewertet. Nur einen Tab verwenden. Eine neue Prüfung ersetzt den vorherigen Versuch, beim Zurücksetzen über die XP-Anzeige werden auch Prüfungsdaten gelöscht. Die Fälle bleiben gleich, die Antwortoptionen werden gemischt. Die Simulation ist für das Selbststudium gedacht. Zeitmessung und Lösungen laufen im Browser und sind einsehbar.
+Der Endzeitpunkt, die Antworten und der Übungsstand der letzten Prüfung bleiben bei verfügbarem lokalem Speicher in diesem Browser. Beim erneuten Öffnen nach Fristende wird der gespeicherte Stand ausgewertet. Nur einen Tab verwenden. Beim Zurücksetzen über die XP-Anzeige werden alle Prüfungsdaten einschliesslich Verlauf gelöscht. Die Simulation ist für das Selbststudium gedacht. Zeitmessung und Lösungen laufen im Browser und sind einsehbar.
+
+
+## Varianten und Lernfortschritt
+
+Je Prüfung werden für die sechs Themen je zwei Auswahlfragen und zwei Rechenaufgaben gestellt. Pro Thema gibt es drei Falltypen, die innerhalb dreier aufeinanderfolgender Versuche je einmal vorkommen. Danach kehren die Falltypen mit anderen Messwerten zurück. Die Optionen werden gemischt. Der aktuelle Versuch bleibt beim Neuladen stabil.
+
+Note = 1 + 5 × erreichte Punkte / 24, gerundet auf eine Dezimalstelle. 14 Punkte ergeben 3,9 und 15 Punkte 4,1. Dies ist der gewählte lineare Übungsschlüssel. Unterschiedlich schwierige Fälle erlauben nur eine orientierende Einschätzung des Lernfortschritts.
+
+Der Verlauf speichert Datum, Punkte, Fallvarianten und Themenwerte lokal. Beim Wechsel zur nächsten Prüfung bleiben die Ergebnisse erhalten. Einzelantworten und Training sind jeweils für die letzte Prüfung verfügbar. Die alte Fassung speicherte nur einen Versuch. Dieser wird beim Update übernommen, für das Datum zählt bei Altversuchen der Startzeitpunkt.

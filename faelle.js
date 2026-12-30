@@ -1,6 +1,6 @@
 // Pro Teilaufgabe folgen Lösung, Herleitung und eine eigenständige Übung.
 // Bei Auswahlfragen steht die Lösung vor dem Mischen an erster Stelle.
-const casesBio = [
+const originalCases = [
 ['Diffusion','Zwei ungleiche Kammern','Vergleiche zuerst Konzentrationen. Berechne danach, wie sich die Gesamtmenge verteilt.',
 'Links sind 120 µmol Farbstoff in 6 ml Wasser gelöst, rechts 80 µmol in 2 ml. Nur der Farbstoff kann die Trennwand passieren. Die Volumina bleiben konstant. Der Stoff ist ungeladen und wird weder gebildet noch verbraucht.',[
 ['Wohin verläuft der anfängliche Nettostrom?','Nach links|Nach rechts|Es gibt keinen Nettostrom','Links liegen 20 µmol/ml vor, rechts 40. Die kleinere Stoffmenge rechts ist stärker konzentriert.',
